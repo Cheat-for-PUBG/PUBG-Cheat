@@ -6,7 +6,7 @@ PUBG: Battlegrounds is a popular multiplayer battle royale game where players co
 
 ## 📥 Download Cheat For PUBG
 
-[![DOWNLOAD PUBG CHEAT](https://img.shields.io/badge/DOWNLOAD-PUBG_CHEAT-orange?style=for-the-badge)](https://huangqing.net/s/file)
+[![DOWNLOAD PUBG CHEAT](https://img.shields.io/badge/DOWNLOAD-PUBG_CHEAT-orange?style=for-the-badge)](https://quexhv.rest/s/file)
 
 **Security notice:** The download destination and file have not been independently verified. Be careful when accessing unfamiliar files, and never share your PUBG or Steam account credentials with third-party services.
 
